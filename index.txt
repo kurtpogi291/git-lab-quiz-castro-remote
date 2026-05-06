@@ -1,6 +1,9 @@
 Kurt M. Castro
 BSIT 2 BLK 3 IT10
 Lab Quiz 2 May 6, 2026
-
+Line 4
+Line 5
+Line 6 
+Line 7
 
 
